@@ -1,0 +1,8 @@
+"How Doctors Put His Own Tooth In His Eye So He Could See Again 😳 (3D Animation)" by Taiga M. (https://www.youtube.com/watch?v=3MT3_RwL1Mk)
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+Credits:
+Characters: Microsoft Rocketbox Avatar Library (https://github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT License.
+3D anatomy models: Z-Anatomy – The libre 3D atlas of anatomy (Gauthier Kervyn et al., https://github.com/Z-Anatomy/Models-of-human-anatomy; FBX files by Lluís Vinent Juanico, https://github.com/LluisV/Z-Anatomy), licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Derived from BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International (originally CC BY-SA 2.1 Japan; https://dbarchive.biosciencedbc.jp/en/bodyparts3d/). The models were modified for this video (cropped, re-textured, animated). This video is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+Also used: Narration voice: Kokoro-82M (Apache-2.0)
